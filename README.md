@@ -1,22 +1,32 @@
-# 📄 Currículo de André da Silva Jesus da Cunha
+# 📄 Currículo — André da Silva Jesus da Cunha
 
-Este repositório contém meu currículo profissional em duas versões:
+Este repositório contém meu currículo profissional atualizado em duas versões:
 
-- ✅ [Visualização online via GitHub Pages](https://asjcdev.github.io/curriculo-andre-cunha/)
-- 📄 [Download em PDF](./Curriculo-Andre.pdf)
+- 🌐 **[Visualização online via GitHub Pages](https://asjcdev.github.io/curriculo-andre-cunha/)**
+- 📄 **[Download em PDF](./Curriculo-Andre.pdf)**
 
 ---
 
 ## 👨‍💻 Sobre mim
 
-Estudante de Análise e Desenvolvimento de Sistemas com experiência em telecomunicações e logística.  
-Busco uma oportunidade de estágio na área de tecnologia, com foco em **programação**, **banco de dados** ou **suporte técnico**.
+**Técnico em Telecomunicações** com mais de 7 anos de experiência prática em redes de **Fibra Óptica (IRLA)**, instalação, manutenção e diagnóstico técnico dentro de SLA, além de vivência em **Suporte Técnico (Help Desk N1 / NOC)** e operações logísticas de grande porte (**Amazon** e **Lojas Americanas**).
+
+Atualmente em desenvolvimento contínuo em **Quality Assurance (QA)**, testes manuais, validação de regras, **SQL**, **Python** e **APIs**.
+
+---
+
+## 🛠️ Principais Competências
+
+- **Telecom & Suporte:** Fibra Óptica, IRLA, ADSL, Diagnóstico de Falhas, SLA, Help Desk N1, Monitoramento de Links (NOC).
+- **Tecnologia & QA:** Testes Manuais, Validação de Regras de Negócio, SQL, Python, HTML/CSS, Git & GitHub.
+- **Logística & Operações:** Inbound, Outbound, Conferência, Acuracidade, Operador de Empilhadeira, CNH B.
 
 ---
 
 ## 🔗 Contato
 
-- 📧 andre.ws@msn.com  
-- 📱 (21) 00000-7876
-- 🔗 [LinkedIn](https://linkedin.com/in/asjcdev)  
-- 💻 [GitHub](https://github.com/asjcdev)
+- 📧 **E-mail:** [asjcdev@gmail.com](mailto:asjcdev@gmail.com)
+- 📱 **Telefone / WhatsApp:** (21) 99823-0240
+- 📍 **Localização:** Nova Iguaçu – RJ
+- 🔗 **LinkedIn:** [linkedin.com/in/asjcdev](https://www.linkedin.com/in/asjcdev)
+- 💻 **GitHub:** [github.com/asjcdev](https://github.com/asjcdev)
